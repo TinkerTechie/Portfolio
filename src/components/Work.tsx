@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { ExternalLink, Github, CheckCircle2, ArrowRight } from 'lucide-react';
 import { projects as allProjects } from '../data/projects';
@@ -160,8 +161,8 @@ export default function Work() {
                         marginTop: '3rem'
                     }}
                 >
-                    <a
-                        href="/projects"
+                    <Link
+                        to="/projects"
                         className="btn btn-outline"
                         style={{
                             padding: '1rem 2.5rem',
@@ -174,7 +175,7 @@ export default function Work() {
                     >
                         View All Projects
                         <ArrowRight size={20} />
-                    </a>
+                    </Link>
                 </motion.div>
             </div>
         </section>
