@@ -72,7 +72,7 @@ export default function Sidebar() {
 
     const socialLinks = [
         { icon: <Github size={18} />, href: 'https://github.com/TinkerTechie' },
-        { icon: <Linkedin size={18} />, href: 'https://linkedin.com' },
+        { icon: <Linkedin size={18} />, href: 'https://www.linkedin.com/in/aparna-singh15147a324/' },
         { icon: <Twitter size={18} />, href: 'https://twitter.com' },
     ];
 

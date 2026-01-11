@@ -14,7 +14,7 @@ export default function Footer() {
           <a href="https://github.com/TinkerTechie/" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
             <Github size={20} />
           </a>
-          <a href="#" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+          <a href="https://www.linkedin.com/in/aparna-singh15147a324/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
             <Linkedin size={20} />
           </a>
           <a href="mailto:aparna.singh2024@nist.rishihood.edu.in" aria-label="Email">
